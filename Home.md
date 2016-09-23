@@ -1,2 +1,2 @@
-Welcome to the daffle_bag wiki!
+![Waiting](https://github.com/Room28Creavites/daffle_bag/blob/master/ACS%20hackathon%20advertisement%20-%20Copy.png?raw=true)Welcome to the daffle_bag wiki!
 # The repository in which you staff unstructured ideas and let them grow# 
